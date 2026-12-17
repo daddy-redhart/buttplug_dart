@@ -17,7 +17,7 @@ enum OutputType {
 }
 
 @JsonEnum(fieldRename: FieldRename.pascal)
-enum InputType { battery, pressure, rssi, button, unknown }
+enum InputType { battery, pressure, rssi, button, acceleration, unknown }
 
 @JsonEnum(fieldRename: FieldRename.pascal)
 enum InputCommand { read, subscribe, unsubscribe, unknown }

@@ -80,6 +80,7 @@ const _$InputTypeEnumMap = {
   InputType.pressure: 'Pressure',
   InputType.rssi: 'Rssi',
   InputType.button: 'Button',
+  InputType.acceleration: 'Acceleration',
   InputType.unknown: 'Unknown',
 };
 
